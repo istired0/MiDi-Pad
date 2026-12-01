@@ -17,7 +17,7 @@
 1. [2026-10-24: Made some research and created the concept for the pad. It's going to be a minimal MIDI keypad with 1 slider,](#2026-10-24-made-some-research-and-created-the-concept-for-th)
 2. [2026-10-25: Added the slider and designed the touch pads and connected everything together. Then added the LEDs and connected them. Made sure everything is good to go, added the 3D models, but the pads aren't sho](#2026-10-25-added-the-slider-and-designed-the-touch-pads-and-)
 3. [2026-10-25: Added more LEDs and the mounting holes.](#2026-10-25-added-more-leds-and-the-mounting-holes)
-4. [2026-10-25: Finalized the project after quite some time](#2026-10-25-finalized-the-project-after-quite-some-time)
+4. [2026-10-25: Finalized the project after quite some time. Connected each part and positioned the LEDs in a more uniform way; made sure nothing is missing from the design. Chose thicker wiring overall](#2026-10-25-finalized-the-project-after-quite-some-time-conne)
 
 ## Design
 
@@ -70,16 +70,19 @@ Organized the design a little bit. Also created the outline for the PCB. Going t
 
 ![Screenshot 2026-10-25 181400](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/7ca4707ba55b5204d1b3bef5f10f38d38604c02c65ae156b863db38f8837a6cf.png)
 
-### 2026-10-25: Finalized the project after quite some time
+### 2026-10-25: Finalized the project after quite some time. Connected each part and positioned the LEDs in a more uniform way; made sure nothing is missing from the design. Chose thicker wiring overall
 
 **3h**
 
-Finalized the project after quite some time                                                                                                                                                                  .
+Finalized the project after quite some time. Connected each part and positioned the LEDs in a more uniform way; made sure nothing is missing from the design. Chose thicker wiring overall
 
+![Screenshot 2026-11-25 151614](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/c67a6ce7b8878cff88746d74ce86cee0b763d7068f71b736c201dd64ae64ab4e.png)
 
+ and made the firmware.                                                                                                                                           
 
 ![Screenshot 2026-10-25 200919](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/1216f2ca5a815344ffe67044b54e4d2c1174a3f1e2ac8992c694915f97ba72be.png)
 
-![Screenshot 2026-10-25 200848](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/ccc99f1612a4cde82dcddb2df8ede770b3449da513864830ac227265d145023e.png)
 
 ![Screenshot 2026-10-25 181400](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/7ca4707ba55b5204d1b3bef5f10f38d38604c02c65ae156b863db38f8837a6cf.png)
+
+![Screenshot 2026-11-25 151647](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/1af94d2198241e36382519be73b67e70d369ba1f4cc9bfc303b222eb3700f3c1.png)
