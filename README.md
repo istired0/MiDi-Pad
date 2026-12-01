@@ -20,7 +20,7 @@ MIDI Pad for the 3rd week of Half-Life by Hack-Club
 | Item | Qty | Supplier | Cost/item | Total Cost | Link |
 |---|---:|---|---:|---:|---|
 | Waveshare ESP32-S3-Zero | 1 | Local | $14.10 | $14.10 | [Link](https://www.local.com) |
-| PCB | 1 | JLCPCB | $7.50 | $7.50 | [Link](https://cart.jlcpcb.com/quote/gerberviewThree/?qs=fd7fc4108f3a4beea41fba4c95d3f7fc_1_0_1_0_0.html) |
+| PCB | 1 | JLCPCB | $9.50 | $9.50 | [Link](https://cart.jlcpcb.com/quote/gerberviewThree/?qs=fd7fc4108f3a4beea41fba4c95d3f7fc_1_0_1_0_0.html) |
 | EC11 | 2 | AliExpress | $0.69 | $1.38 | [Link](https://www.aliexpress.com/item/1005008773438800.html) |
 | Slider | 1 | AliExpress | $1.09 | $1.09 | [Link](https://www.aliexpress.com/item/1005006209830171.html) |
 | LEDs | 1 | AliExpress | $3.36 | $3.36 | [Link](https://www.aliexpress.com/item/1005010491444748.html?algo_exp_id=ceb25d67-8682-459a-a1eb-4a9fbcac892f-5&pdp_ext_f=%7B%22order%22%3A%2249%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005010491444748%7C_p_origin_prod%3A) |
