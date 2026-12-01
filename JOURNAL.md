@@ -63,7 +63,8 @@ Added the slider and designed the touch pads and connected everything together. 
 **3h**
 
 Added more LEDs and the mounting holes.
-Organized the design a little bit. Also created the outline for the PCB. Going to do the wiring next time and going to check the tolerances; don't want the parts being too close to the edge.                                                                                                                         
+Organized the design a little bit. Also created the outline for the PCB. Going to do the wiring next time and going to check the tolerances; don't want the parts being too close to the edge.   
+                                                                                                                      
 ![Screenshot 2026-10-25 153327](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/f196c07546503c34f44990d2692eb60b0a9223d7c2680c5ac58044f81829c471.png)
 
 ![Screenshot 2026-10-25 153218](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/9781694900af8cb7efb5c6f7159998ed2ebcb69045605cb3c0be983ee572ee16.png)
