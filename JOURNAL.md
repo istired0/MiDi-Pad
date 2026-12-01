@@ -16,7 +16,7 @@
 
 1. [2026-10-24: Made some research and created the concept for the pad. It's going to be a minimal MIDI keypad with 1 slider,](#2026-10-24-made-some-research-and-created-the-concept-for-th)
 2. [2026-10-25: Added the slider and designed the touch pads and connected everything together. Then added the LEDs and connected them. Made sure everything is good to go, added the 3D models, but the pads aren't sho](#2026-10-25-added-the-slider-and-designed-the-touch-pads-and-)
-3. [2026-10-25: Added more LEDs and mounting holes.](#2026-10-25-added-more-leds-and-mounting-holes)
+3. [2026-10-25: Added more LEDs and the mounting holes.](#2026-10-25-added-more-leds-and-the-mounting-holes)
 4. [2026-10-25: Finalized the project after quite some time](#2026-10-25-finalized-the-project-after-quite-some-time)
 
 ## Design
@@ -58,19 +58,17 @@ Added the slider and designed the touch pads and connected everything together. 
 
 ![Screenshot 2026-10-25 152911](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/cee08b48b1c6556394f34a691e492c77e20248d8e569aead58dc48227061c46d.png)
 
-### 2026-10-25: Added more LEDs and mounting holes.
+### 2026-10-25: Added more LEDs and the mounting holes.
 
 **3h**
 
-Added more LEDs and mounting holes.
-Organized the design a little bit                                                                                                                                                                                                
-
+Added more LEDs and the mounting holes.
+Organized the design a little bit. Also created the outline for the PCB. Going to do the wiring next time and going to check the tolerances; don't want the parts being too close to the edge.                                                                                                                         
 ![Screenshot 2026-10-25 153327](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/f196c07546503c34f44990d2692eb60b0a9223d7c2680c5ac58044f81829c471.png)
 
 ![Screenshot 2026-10-25 153218](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/9781694900af8cb7efb5c6f7159998ed2ebcb69045605cb3c0be983ee572ee16.png)
 
 ![Screenshot 2026-10-25 181400](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/7ca4707ba55b5204d1b3bef5f10f38d38604c02c65ae156b863db38f8837a6cf.png)
-.
 
 ### 2026-10-25: Finalized the project after quite some time
 
