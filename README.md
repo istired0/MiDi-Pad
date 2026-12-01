@@ -8,11 +8,11 @@ MIDI Pad for the 3rd week of Half-Life by Hack-Club
                                                                                                                                                                                    
 
 # Showcase
-<img width="1443" height="810" alt="Screenshot 2026-12-01 200654" src="https://github.com/user-attachments/assets/7025fc91-d7e6-487c-bff7-f252ae1d013e" />
+<img width="1443" height="810" alt="Schematic" src="https://github.com/user-attachments/assets/7025fc91-d7e6-487c-bff7-f252ae1d013e" />
 
-<img width="1083" height="553" alt="Screenshot 2026-12-01 194857" src="https://github.com/user-attachments/assets/534cec67-ad15-4b7a-8ce3-cf93276daaee" />
+<img width="1083" height="553" alt="PCB" src="https://github.com/user-attachments/assets/534cec67-ad15-4b7a-8ce3-cf93276daaee" />
 
-<img width="1090" height="586" alt="Screenshot 2026-12-01 200022" src="https://github.com/user-attachments/assets/4aa17c9c-bf13-416a-a9df-36924cb13749" />
+<img width="1090" height="586" alt="Final" src="https://github.com/user-attachments/assets/4aa17c9c-bf13-416a-a9df-36924cb13749" />
 
 
 # BOM
