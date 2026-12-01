@@ -14,20 +14,20 @@
 
 ## Contents
 
-1. [2026-10-24: Made some research and created the concept for the pad. It's going to be a minimal MIDI keypad with 1 slider,](#2026-10-24-made-some-research-and-created-the-concept-for-th)
+1. [2026-10-24: Did some research and created the concept for the pad. It's going to be a minimal MIDI keypad with 1 slider,](#2026-10-24-did-some-research-and-created-the-concept-for-the)
 2. [2026-10-25: Added the slider and designed the touch pads and connected everything together. Then added the LEDs and connected them. Made sure everything is good to go, added the 3D models, but the pads aren't sho](#2026-10-25-added-the-slider-and-designed-the-touch-pads-and-)
 3. [2026-10-25: Added more LEDs and the mounting holes.](#2026-10-25-added-more-leds-and-the-mounting-holes)
 4. [2026-10-25: Finalized the project after quite some time. Connected each part and positioned the LEDs in a more uniform way; made sure nothing is missing from the design. Chose thicker wiring overall](#2026-10-25-finalized-the-project-after-quite-some-time-conne)
 
 ## Design
 
-### 2026-10-24: Made some research and created the concept for the pad. It's going to be a minimal MIDI keypad with 1 slider,
+### 2026-10-24: Did some research and created the concept for the pad. It's going to be a minimal MIDI keypad with 1 slider,
 
 **5h**
 
-Made some research and created the concept for the pad. It's going to be a minimal MIDI keypad with 1 slider,
-2 Rotary encoders and LEDs.                                                                                                   
-.
+Did some research and created the concept for the pad. It's going to be a minimal MIDI keypad with 1 slider,
+2 Rotary encoders and LEDs. Might make the LEDs light up in a different color for each note.                                                                                                   
+
 ![Screenshot 2026-10-24 190854](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/7daf64007b7f1f17dc9551e3aa84f77d30e6af8779cca045159dfb537c6ac932.png)
 
 ![Screenshot 2026-10-24 190849](https://halflife.hackclub-assets.com/sessions/1KXLVB8rP6pAw5De3PjOnIS89eGAVRih/8ba6cd6f7d7a1a69f0a9c6e16a0b32d8c1e1a71e8882e5f1489020666cd0165e.png)
