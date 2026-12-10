@@ -1,10 +1,14 @@
 # MiDi-Pad
 MIDI Pad for the 3rd week of Half-Life by Hack-Club
-                                                                                                                                                                                  
+A minimal MIDI Pad designed for comfort and portability. 
+It features a 7-key layout, two knobs, and a slider.
+What I wanted to achieve with this project was portability while still keeping all functionality.                                                                                                    
+                                                                                                                                                                                
 # Features
 - Minimal
 - 7-key layout
 - RGB LEDs
+- Offers note customization for various needs.
                                                                                                                                                                                    
 
 # Showcase
