@@ -12,7 +12,8 @@ What I wanted to achieve with this project was portability while still keeping a
                                                                                                                                                                                    
 
 # Showcase
-<img width="1443" height="810" alt="Schematic" src="https://github.com/user-attachments/assets/7025fc91-d7e6-487c-bff7-f252ae1d013e" />
+
+<img width="1469" height="828"  alt="Schematic" src="https://github.com/user-attachments/assets/053d92e6-6f31-4e64-ae94-fd2a104382df" />
 
 <img width="1083" height="553" alt="PCB" src="https://github.com/user-attachments/assets/534cec67-ad15-4b7a-8ce3-cf93276daaee" />
 
