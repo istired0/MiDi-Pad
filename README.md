@@ -7,9 +7,15 @@ What I wanted to achieve with this project was portability while still keeping a
 # Features
 - Minimal
 - 7-key layout
+- Linear Slider
+- 2 Rotary encoders
 - RGB LEDs
 - Offers note customization for various needs.
+
                                                                                                                                                                                    
+# How it works 
+The MC reads inputs from the capacitive touch keys, the two rotary encoders(and their buttons), and a slider. Each input is processed and translated into MIDI messages. The touch pads can trigger MIDI notes, while the encoders and slider can send MIDI Control messages to adjust parameters such as volume, pitch, and effects. These messages are transmitted to your computer, where MIDI-compatible software interprets them and performs the corresponding actions.
+Additionally, the LEDs can be programmed to light in a different color depending on the note. 
 
 # Showcase
 
