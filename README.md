@@ -10,7 +10,7 @@ What I wanted to achieve with this project was portability while still keeping a
 - Linear Slider
 - 2 Rotary encoders
 - RGB LEDs
-- Offers note customization for various needs.
+- Offers note customization for various needs (For example, the notes assigned to each key, or the effects applied by the slider)
 
                                                                                                                                                                                    
 # How it works 
