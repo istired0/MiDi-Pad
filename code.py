@@ -13,7 +13,7 @@ from adafruit_midi.control_change import ControlChange
 
 
 pixels = neopixel.NeoPixel(
-    board.GP13,
+    board.IO13,
     6,                 #n_of_LEDs
     brightness=0.3,
     auto_write=True,
@@ -32,19 +32,19 @@ def color_wheel(pos):
 
 midi = adafruit_midi.MIDI(midi_out=usb_midi.ports[1], out_channel=0)
 
-keys_pins = [board.GP6, board.GP7,board.GP8,board.GP9,board.GP10,board.GP11,board.GP12]
-buttons_pins = [board.TX, board.RX]
+keys_pins = [board.IO6, board.IO7,board.IO8,board.IO9,board.IO10,board.IO11,board.IO12]
+buttons_pins = [board.TX, board.RX] # still havent decided what to do with those
 
 
 
 encoder1 = rotaryio.IncrementalEncoder(
-    board.GP1, board.GP2
+    board.IO1, board.IO2
 )  
 encoder2 = rotaryio.IncrementalEncoder(
-    board.GP3, board.GP4
+    board.IO3, board.IO4
 )
 
-slider = analogio.AnalogIn(board.GP5)  
+slider = analogio.AnalogIn(board.IO5)  
 
 notes = [60, 62, 64, 65, 67, 69, 71]
 keys = []
