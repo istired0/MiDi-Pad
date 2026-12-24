@@ -24,6 +24,7 @@ Additionally, the LEDs can be programmed to light in a different color depending
 <img width="1287" height="679" alt="PCB" src="https://github.com/user-attachments/assets/9ca7ee62-a2a3-4697-8c9a-7440664dd276" />
 
 <img width="1248" height="703" alt="Final" src="https://github.com/user-attachments/assets/c95e1651-0d14-42ec-be40-faf215ed1119" />
+<img width="1184" height="777" alt="Back" src="https://github.com/user-attachments/assets/5ea46ea3-58b9-4bda-90e6-1f8b00d33aa8" />
 
 
 # BOM
