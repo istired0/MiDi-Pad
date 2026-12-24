@@ -3,7 +3,16 @@ MIDI Pad for the 3rd week of Half-Life by Hack-Club
 A minimal MIDI Pad designed for comfort and portability. 
 It features a 7-key layout, two knobs, and a slider.
 What I wanted to achieve with this project was portability while still keeping all functionality; I also made customization a top priority to make sure it fits all needs
-                                                                                                                                                                                
+ 
+# Showcase
+
+<img width="1469" height="828"  alt="Schematic" src="https://github.com/user-attachments/assets/053d92e6-6f31-4e64-ae94-fd2a104382df" />
+
+<img width="1287" height="679" alt="PCB" src="https://github.com/user-attachments/assets/9ca7ee62-a2a3-4697-8c9a-7440664dd276" />
+
+<img width="1248" height="703" alt="Final" src="https://github.com/user-attachments/assets/c95e1651-0d14-42ec-be40-faf215ed1119" />
+<img width="1184" height="777" alt="Back" src="https://github.com/user-attachments/assets/5ea46ea3-58b9-4bda-90e6-1f8b00d33aa8" />
+                                                                                                                                                                               
 # Features
 - Minimal
 - 7-key layout
@@ -16,15 +25,6 @@ What I wanted to achieve with this project was portability while still keeping a
 # How it works 
 The MC reads inputs from the capacitive touch keys, the two rotary encoders(and their buttons), and a slider. Each input is processed and translated into MIDI messages. The touch pads can trigger MIDI notes, while the encoders and slider can send MIDI Control messages to adjust parameters such as volume, pitch, and effects. These messages are transmitted to your computer, where MIDI-compatible software interprets them and performs the corresponding actions.
 Additionally, the LEDs can be programmed to light in a different color depending on the note. 
-
-# Showcase
-
-<img width="1469" height="828"  alt="Schematic" src="https://github.com/user-attachments/assets/053d92e6-6f31-4e64-ae94-fd2a104382df" />
-
-<img width="1287" height="679" alt="PCB" src="https://github.com/user-attachments/assets/9ca7ee62-a2a3-4697-8c9a-7440664dd276" />
-
-<img width="1248" height="703" alt="Final" src="https://github.com/user-attachments/assets/c95e1651-0d14-42ec-be40-faf215ed1119" />
-<img width="1184" height="777" alt="Back" src="https://github.com/user-attachments/assets/5ea46ea3-58b9-4bda-90e6-1f8b00d33aa8" />
 
 
 # BOM
