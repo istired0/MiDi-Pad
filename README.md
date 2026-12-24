@@ -37,4 +37,4 @@ Additionally, the LEDs can be programmed to light in a different color depending
 | Slider | 1 | AliExpress | $1.09 | $1.09 | [Link](https://www.aliexpress.com/item/1005006209830171.html) |
 | LEDs | 1 | AliExpress | $3.36 | $3.36 | [Link](https://www.aliexpress.com/item/1005010491444748.html?algo_exp_id=ceb25d67-8682-459a-a1eb-4a9fbcac892f-5&pdp_ext_f=%7B%22order%22%3A%2249%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005010491444748%7C_p_origin_prod%3A) |
 | Estimated shipping | - | — | — | $1.19 | — |
-| **Total** |  |  |  | **$28.62** |  |
+| **Total** |  |  |  | **$30.62** |  |
